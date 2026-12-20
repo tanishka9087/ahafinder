@@ -1,6 +1,6 @@
 # AhaFinder: Activation & Aha-Moment Analytics for a Savings App
 
-**Live:** [piku020505.github.io/ahafinder](https://piku020505.github.io/ahafinder/) is a 3D walk-through of the findings (coins falling through the funnel, the KYC leak, the aha moment). The older interactive explorer is at [/explorer.html](https://piku020505.github.io/ahafinder/explorer.html). Rebuild the page with `python src/page/build.py`.
+**Live:** [tanishka9087.github.io/ahafinder](https://tanishka9087.github.io/ahafinder/) is a 3D walk-through of the findings (coins falling through the funnel, the KYC leak, the aha moment). The older interactive explorer is at [/explorer.html](https://tanishka9087.github.io/ahafinder/explorer.html). Rebuild the page with `python src/page/build.py`.
 
 **Product analytics case study** on 1.07M events from 100K users of *Sona*, a fictional digital-gold micro-savings app (think UPI + daily AutoSave). It answers the two questions every growth PM asks:
 
@@ -81,3 +81,9 @@ streamlit run app/dashboard.py
 ```
 
 The data tests caught a real bug during development: the generator could timestamp a purchase *before* UPI was linked. `test_step_order_in_time` now guards against it.
+
+---
+
+### Attribution
+- **Original project & MIT License:** [Pravin Kumar Mahato (`piku020505`)](https://github.com/piku020505/ahafinder)
+- **Repository organization, security hardening & deployment:** [tanishka9087](https://github.com/tanishka9087)
